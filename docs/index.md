@@ -1,17 +1,34 @@
-# Bienvenido a mi web :D
+<p align="center">
+  <img src="assets/utpl2.png" width="250">
+</p>
 
-For full documentation visit [mkdocs.org](https://www.mkdocs.org).
+# UNIDAD TECNICA PARTICULAR DE LOJA
 
-## Commands
+Bienvenido al entorno virtual, este espacio está diseñado para centralizar todos los recursos, lecturas y tareas de la asignatura
 
-* `mkdocs new [dir-name]` - Create a new project.
-* `mkdocs serve` - Start the live-reloading docs server.
-* `mkdocs build` - Build the documentation site.
-* `mkdocs -h` - Print help message and exit.
+---
 
-## Project layout
+## Objetivos del Curso
+En esta unidad aprenderemos a:
+* Dominar el **aprendizaje**
+* Gestion de **proyectos** 
+* Publicar documentación técnica profesional
 
-    mkdocs.yml    # The configuration file.
-    docs/
-        index.md  # The documentation homepage.
-        ...       # Other markdown pages, images and other files.
+!!! Próxima Entrega
+    La tarea de la Unidad 1 vence el próximo **viernes** no olvides revisar la sección de ejercicios
+
+---
+
+## 📚 Unidades de Estudio
+
+| Unidad | Título | Estado |
+| :--- | :--- | :--- |
+| 1 | Plataformas web | ✅ Completado |
+| 2 | Fisica | 🔄 En curso |
+| 3 | Base de Datos Avanzada | ⏳ Pendiente |
+
+---
+
+### 💡 Recursos Rápidos
+???+ tip "Documentación Oficial"
+    Si tienes dudas técnicas, siempre puedes consultar la [guia de mkdcos](https://www.mkdocs.org)
